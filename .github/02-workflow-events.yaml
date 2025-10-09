@@ -4,7 +4,7 @@ on: push
 
 
 jobs:
-  echo:
+  echo-event:
     runs-on: ubuntu-latest
     steps:
       - name: echo
