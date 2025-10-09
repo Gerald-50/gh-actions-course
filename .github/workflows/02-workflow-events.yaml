@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Say Event
-        run: echo "event by a(n) ${{ github.event }}" 
+        run: echo "event by a(n) ${{ github.event_name }}" 
