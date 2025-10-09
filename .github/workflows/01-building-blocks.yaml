@@ -17,4 +17,9 @@ jobs:
           exit 0     
       - name: Say Bye
         run: echo "bye"
-        
+  echo-event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Event
+        run: echo "event ${{ toJSON(github.event) }}" 
+       
