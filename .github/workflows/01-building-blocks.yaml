@@ -16,4 +16,9 @@ jobs:
           echo "I will succeed"
           exit 0     
       - name: Say Bye
-        run: echo "bye"       
+        run: echo "bye"
+  echo-event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: echo
+        run: echo "Triggered by ${{ github.event }} event."             
