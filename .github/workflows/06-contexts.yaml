@@ -27,5 +27,6 @@ jobs:
           echo "Variable value: ${{vars.MY_VAR}}"
       - name: condition
         if: vars.MY_CONDITION_VAR == 'true' 
-        run: echo "Condition is TRUE ${{ var.MY_CONDITION_VAR }}"
+        run: |
+          echo "Condition is TRUE ${{ var.MY_CONDITION_VAR }}"
         
