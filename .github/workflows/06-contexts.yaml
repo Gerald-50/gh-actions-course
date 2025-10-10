@@ -29,6 +29,5 @@ jobs:
         if: vars.MY_CONDITION_VAR == 'true' 
         run: |
           echo "Condition is TRUE ${{ vars.MY_CONDITION_VAR }}"
-        else:
-        run: echo "Condition is FALSE"  
+ 
         
